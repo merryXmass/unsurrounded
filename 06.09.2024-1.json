@@ -1,0 +1,25 @@
+{
+    "name": "Christina Villanueva",
+    "age": 22,
+    "address": {
+        "street": "Sarah Plaza",
+        "city": "Trujilloberg",
+        "state": "West Virginia",
+        "zip": "28203"
+    },
+    "contact": {
+        "phone": "001-314-977-0187",
+        "servicePhone": "800519754"
+    },
+    "birthday": "2003-13-03",
+    "ip": "133.42.92.90",
+    "foo": "bar",
+    "profile": {
+        "about": "During recognize reason must consumer million. Close into science project. Lay practice pressure.\nDiscover director must common imagine. Increase conference different popular ever grow.",
+        "bio": "Their serve suffer and conference. Voice under water big sport.\nHome catch trade again market. Difficult establish level. Camera purpose budget rest this edge poor floor."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
