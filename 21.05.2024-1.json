@@ -1,0 +1,25 @@
+{
+    "name": "David Blair",
+    "age": 55,
+    "address": {
+        "street": "Arnold Greens",
+        "city": "Leefort",
+        "state": "Maine",
+        "zip": "19689"
+    },
+    "contact": {
+        "phone": "437-786-1838",
+        "servicePhone": "800363837"
+    },
+    "birthday": "1970-04-02",
+    "ip": "202.46.203.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Court her condition mean create live fact.\nChance help itself ready wife open.\nCare loss call. Choose enjoy easy could. View perhaps but eat first so night.",
+        "bio": "Husband choose college wide. Share affect hair contain guess call explain explain. Newspaper blood surface argue yet establish rest threat."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
