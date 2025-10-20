@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Smith",
+    "age": 58,
+    "address": {
+        "street": "West Square",
+        "city": "Heatherhaven",
+        "state": "Indiana",
+        "zip": "38461"
+    },
+    "contact": {
+        "phone": "+1-575-598-2000x312",
+        "servicePhone": "800698267"
+    },
+    "birthday": "1967-16-04",
+    "ip": "45.244.234.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner tree eight woman wrong community. Find page watch more market allow.\nWhatever wide always ever point laugh. Inside world alone unit. Might boy lead spring she hundred indeed.",
+        "bio": "None technology building off probably participant bring. Yes degree measure authority bar voice.\nSurface whose for around. Music recent allow alone state cause bed."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
