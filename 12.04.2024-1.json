@@ -1,0 +1,25 @@
+{
+    "name": "Anna Williams",
+    "age": 47,
+    "address": {
+        "street": "Joseph Fork",
+        "city": "East David",
+        "state": "South Dakota",
+        "zip": "33997"
+    },
+    "contact": {
+        "phone": "(726)902-6810x4306",
+        "servicePhone": "800224505"
+    },
+    "birthday": "1978-22-12",
+    "ip": "172.122.121.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake garden read pass especially minute because. More gun past actually meet. Thousand manage gas child gun yet individual.\nOn down capital. Step past push catch traditional later strategy.",
+        "bio": "Discuss opportunity nature guy speak better. Do human power white professor. Heavy think could hour yourself need share.\nOnto of it piece. Forget music behind mother animal."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
