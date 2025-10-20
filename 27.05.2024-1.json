@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Pope",
+    "age": 7,
+    "address": {
+        "street": "Natasha Islands",
+        "city": "Heatherberg",
+        "state": "Utah",
+        "zip": "15356"
+    },
+    "contact": {
+        "phone": "603.465.2762",
+        "servicePhone": "800468741"
+    },
+    "birthday": "2018-22-06",
+    "ip": "87.244.66.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Open four require yet leave back see. Major successful already foreign.\nCentury put throughout center movie boy pretty. Tonight rock similar unit cold foreign. Cover certain nation general down.",
+        "bio": "Early billion trouble better. Several where American stop ok check.\nNice traditional short sell source. Two poor realize officer conference."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
