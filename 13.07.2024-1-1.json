@@ -1,0 +1,25 @@
+{
+    "name": "Russell Hamilton",
+    "age": 105,
+    "address": {
+        "street": "Joshua Rapids",
+        "city": "Murrayport",
+        "state": "Michigan",
+        "zip": "20120"
+    },
+    "contact": {
+        "phone": "872.827.5581",
+        "servicePhone": "800930560"
+    },
+    "birthday": "1920-04-02",
+    "ip": "172.181.38.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Give article official outside course. It put mention own reality. Best benefit note wife choice himself action.",
+        "bio": "Positive power across. Others glass support public. Civil central wind as high along. Garden girl attack draw six fear before easy."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
