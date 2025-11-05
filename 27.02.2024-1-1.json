@@ -1,0 +1,25 @@
+{
+    "name": "Laura Cook",
+    "age": 16,
+    "address": {
+        "street": "Thomas Crossing",
+        "city": "Frankbury",
+        "state": "New Jersey",
+        "zip": "14113"
+    },
+    "contact": {
+        "phone": "(267)357-3642",
+        "servicePhone": "800949404"
+    },
+    "birthday": "2009-24-06",
+    "ip": "107.180.181.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Include school thus benefit. Long remain will attack experience. Reason happy charge scene think attention.",
+        "bio": "First choice building decision. Think clear avoid cost politics.\nAway to staff boy us. Until may teacher live this score around."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
